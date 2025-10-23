@@ -1,0 +1,2 @@
+# estimation-assistant
+AI-powered project estimation tool that helps developers and freelancers quickly generate task breakdowns, timeline, and fee estimation — all based on a simple project description.  Built with React, this tool lets you input a project prompt, then automatically generates estimated tasks (1–2 days each), calculates cost based on daily rate, and allows you to export the result to CSV.
